@@ -1,9 +1,3 @@
-"""
-Photobooth Flask backend.
-
-Run with:  python3 app.py
-Then open a browser (ideally Chromium in kiosk mode) to http://localhost:5000
-"""
 import base64
 import io
 import json
